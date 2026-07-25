@@ -5,7 +5,11 @@ An AI-powered mock interview platform that helps candidates prepare for job inte
 The application analyzes a candidate's resume and generates interview questions based on their skills, projects, experience, target job role, interview type, and selected difficulty level.
 
 ---
+## 🌐 Live Demo
 
+🚀 Try the deployed application here:
+
+https://ai-interview-preparation-assistant-ukl16t.streamlit.app/
 ## 🚀 Project Overview
 
 Preparing for interviews can be difficult because candidates often do not know what questions may be asked based on their resume and target job role.
